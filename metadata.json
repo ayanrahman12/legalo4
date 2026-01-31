@@ -1,0 +1,8 @@
+{
+  "name": "LegaloAI - Enterprise Compliance Hub",
+  "description": "A high-end, 3D-animated enterprise compliance and legal intelligence platform for managing DPDP act compliance, obligations, and evidence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
